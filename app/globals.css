@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+body {
+  background: #0a0a0c;
+  color: #e4e4e7;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+}
+
+.card {
+  border-radius: 0.75rem;
+  border: 1px solid #27272a;
+  background: #111114;
+  padding: 1rem;
+}
+
+.input {
+  border-radius: 0.5rem;
+  border: 1px solid #3f3f46;
+  background: #18181b;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  color: #e4e4e7;
+  outline: none;
+}
+.input:focus {
+  border-color: #3b82f6;
+}
+
+.btn-primary {
+  border-radius: 0.5rem;
+  background: #2563eb;
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: white;
+  cursor: pointer;
+}
+.btn-primary:hover {
+  background: #1d4ed8;
+}
+
+.btn-ghost {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.75rem;
+  color: #a1a1aa;
+  cursor: pointer;
+  border-radius: 0.375rem;
+}
+.btn-ghost:hover {
+  background: #27272a;
+}
+
+.btn-mini {
+  border-radius: 0.375rem;
+  border: 1px solid #3f3f46;
+  padding: 0.125rem 0.5rem;
+  font-size: 0.75rem;
+  color: #d4d4d8;
+  cursor: pointer;
+}
+.btn-mini:hover {
+  background: #27272a;
+}
